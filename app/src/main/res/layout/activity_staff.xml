@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground">
+
+    <!-- ================================================= -->
+    <!-- Staff Title -->
+    <!-- ================================================= -->
+    <TextView
+        android:id="@+id/tvStaffTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="32dp"
+        android:layout_marginEnd="24dp"
+        android:fontFamily="sans-serif-medium"
+        android:text="Staff"
+        android:textColor="?android:attr/textColorPrimary"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- ================================================= -->
+    <!-- Staff Subtitle -->
+    <!-- ================================================= -->
+    <TextView
+        android:id="@+id/tvStaffSubtitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="Manage your StaffFlow team"
+        android:textColor="?android:attr/textColorSecondary"
+        android:textSize="15sp"
+        app:layout_constraintEnd_toEndOf="@id/tvStaffTitle"
+        app:layout_constraintStart_toStartOf="@id/tvStaffTitle"
+        app:layout_constraintTop_toBottomOf="@id/tvStaffTitle" />
+
+    <!-- ================================================= -->
+    <!-- Staff RecyclerView -->
+    <!-- ================================================= -->
+    <!-- Added tools:listitem to visualize list in Android Studio -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvStaff"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginEnd="20dp"
+        android:clipToPadding="false"
+        android:paddingBottom="90dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvStaffSubtitle"
+        tools:listitem="@android:layout/simple_list_item_1" />
+
+    <!-- ================================================= -->
+    <!-- Empty State -->
+    <!-- ================================================= -->
+    <TextView
+        android:id="@+id/tvEmptyStaff"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:padding="40dp"
+        android:text="No staff members found"
+        android:textColor="?android:attr/textColorSecondary"
+        android:textSize="16sp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/rvStaff"
+        app:layout_constraintEnd_toEndOf="@id/rvStaff"
+        app:layout_constraintStart_toStartOf="@id/rvStaff"
+        app:layout_constraintTop_toTopOf="@id/rvStaff" />
+
+    <!-- ================================================= -->
+    <!-- Add Staff FAB -->
+    <!-- ================================================= -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabAddStaff"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="24dp"
+        android:layout_marginBottom="24dp"
+        android:contentDescription="Add Staff"
+        android:src="@android:drawable/ic_input_add"
+        app:backgroundTint="?attr/colorPrimary"
+        app:elevation="6dp"
+        app:hoveredFocusedTranslationZ="12dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:pressedTranslationZ="12dp"
+        app:tint="@color/white" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

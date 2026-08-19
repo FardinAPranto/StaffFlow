@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<manifest
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- ===================================================== -->
+    <!-- Internet -->
+    <!-- ===================================================== -->
+
+    <uses-permission
+        android:name="android.permission.INTERNET" />
+
+    <!-- ===================================================== -->
+    <!-- Android 13+ Notification Permission -->
+    <!-- ===================================================== -->
+
+    <uses-permission
+        android:name="android.permission.POST_NOTIFICATIONS" />
+
+
+    <!-- ===================================================== -->
+    <!-- Application -->
+    <!-- ===================================================== -->
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/logo"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/logo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.StaffFlow"
+        android:usesCleartextTraffic="false">
+
+
+        <!-- ================================================= -->
+        <!-- Login Activity -->
+        <!-- ================================================= -->
+
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+
+            <intent-filter>
+
+                <action
+                    android:name="android.intent.action.MAIN" />
+
+                <category
+                    android:name="android.intent.category.LAUNCHER" />
+
+            </intent-filter>
+
+        </activity>
+
+
+        <!-- ================================================= -->
+        <!-- Dashboard Activity -->
+        <!-- ================================================= -->
+
+        <activity
+            android:name=".DashboardActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+
+        <!-- ================================================= -->
+        <!-- Main Activity -->
+        <!-- ================================================= -->
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+
+        <!-- ================================================= -->
+        <!-- Projects Activity -->
+        <!-- ================================================= -->
+
+        <activity
+            android:name=".dashboard.ProjectsActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+
+        <!-- ================================================= -->
+        <!-- Project Details Activity -->
+        <!-- ================================================= -->
+
+        <activity
+            android:name=".projects.ProjectDetailsActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+
+        <!-- ================================================= -->
+        <!-- Staff Activity -->
+        <!-- ================================================= -->
+
+        <activity
+            android:name=".staff.StaffActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+
+        <!-- ================================================= -->
+        <!-- Staff Details Activity -->
+        <!-- ================================================= -->
+
+        <activity
+            android:name=".staff.StaffDetailsActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+
+        <!-- ================================================= -->
+        <!-- Reports Activity -->
+        <!-- ================================================= -->
+
+        <activity
+            android:name=".reports.ReportsActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+
+        <!-- ================================================= -->
+        <!-- Firebase Cloud Messaging Service -->
+        <!-- ================================================= -->
+
+        <service
+            android:name=".notification.StaffFlowFirebaseMessagingService"
+            android:exported="false">
+
+            <intent-filter>
+
+                <action
+                    android:name="com.google.firebase.MESSAGING_EVENT" />
+
+            </intent-filter>
+
+        </service>
+
+
+        <!-- ================================================= -->
+        <!-- FileProvider -->
+        <!-- Used for PDF / CSV sharing -->
+        <!-- ================================================= -->
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="com.fi.staffflow.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+
+        </provider>
+
+
+    </application>
+
+</manifest>

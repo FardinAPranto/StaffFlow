@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+
+    android:background="?android:attr/colorBackground"
+    android:fillViewport="true">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:orientation="vertical"
+        android:padding="20dp">
+
+
+        <!-- ===================================================== -->
+        <!-- PROJECT HEADER -->
+        <!-- ===================================================== -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+
+            <!-- ================================================= -->
+            <!-- Project Name + Description -->
+            <!-- ================================================= -->
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+
+                <TextView
+                    android:id="@+id/tvProjectDetailsName"
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+
+                    android:fontFamily="sans-serif-medium"
+
+                    android:text="Riyadh Project"
+                    android:textColor="?android:attr/textColorPrimary"
+                    android:textSize="26sp"
+                    android:textStyle="bold" />
+
+
+                <TextView
+                    android:id="@+id/tvProjectDetailsDescription"
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+
+                    android:layout_marginTop="4dp"
+
+                    android:text="Saudi Manpower Project"
+                    android:textColor="?android:attr/textColorSecondary"
+                    android:textSize="15sp" />
+
+            </LinearLayout>
+
+
+            <!-- ================================================= -->
+            <!-- EDIT PROJECT -->
+            <!-- ================================================= -->
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnEditProject"
+
+                style="@style/Widget.Material3.Button.TonalButton"
+
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+
+                android:text="Edit"
+                android:textAllCaps="false"
+
+                app:cornerRadius="10dp"
+                app:icon="@android:drawable/ic_menu_edit"
+                app:iconPadding="4dp" />
+
+        </LinearLayout>
+
+
+        <!-- ===================================================== -->
+        <!-- DEACTIVATE PROJECT -->
+        <!-- ===================================================== -->
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnDeactivateProject"
+
+            style="@style/Widget.Material3.Button.OutlinedButton"
+
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+
+            android:layout_marginTop="16dp"
+
+            android:text="Deactivate Project"
+            android:textAllCaps="false"
+            android:textColor="@color/expense_red"
+            android:textSize="15sp"
+
+            app:cornerRadius="12dp"
+            app:strokeColor="@color/expense_red"
+            app:strokeWidth="1dp" />
+
+
+        <!-- ===================================================== -->
+        <!-- CURRENT BALANCE CARD -->
+        <!-- ===================================================== -->
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:layout_marginTop="24dp"
+
+            app:cardBackgroundColor="?attr/colorPrimary"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="6dp">
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+
+                android:background="@drawable/bg_dashboard_header"
+
+                android:orientation="vertical"
+                android:padding="24dp">
+
+
+                <!-- Current Balance Label -->
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+
+                    android:text="Current Balance"
+                    android:textColor="#E3F2FD"
+                    android:textSize="14sp" />
+
+
+                <!-- Current Balance -->
+
+                <TextView
+                    android:id="@+id/tvDetailsBalance"
+
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+
+                    android:layout_marginTop="8dp"
+
+                    android:text="SAR 0.00"
+                    android:textColor="@color/white"
+                    android:textSize="32sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+
+        <!-- ===================================================== -->
+        <!-- INCOME / EXPENSE BUTTONS -->
+        <!-- ===================================================== -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:layout_marginTop="24dp"
+
+            android:orientation="horizontal">
+
+
+            <!-- ================================================= -->
+            <!-- ADD INCOME -->
+            <!-- ================================================= -->
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAddIncome"
+
+                style="@style/Widget.Material3.Button"
+
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+
+                android:backgroundTint="@color/income_green"
+
+                android:text="Add Income"
+                android:textAllCaps="false"
+                android:textSize="15sp"
+
+                app:cornerRadius="12dp"
+                app:icon="@android:drawable/ic_input_add"
+                app:iconGravity="textStart" />
+
+
+            <!-- ================================================= -->
+            <!-- ADD EXPENSE -->
+            <!-- ================================================= -->
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAddExpense"
+
+                style="@style/Widget.Material3.Button"
+
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+
+                android:backgroundTint="@color/expense_red"
+
+                android:text="Add Expense"
+                android:textAllCaps="false"
+                android:textSize="15sp"
+
+                app:cornerRadius="12dp"
+                app:icon="@android:drawable/ic_delete"
+                app:iconGravity="textStart" />
+
+        </LinearLayout>
+
+
+        <!-- ===================================================== -->
+        <!-- ADD ADVANCE -->
+        <!-- ===================================================== -->
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAddAdvance"
+
+            style="@style/Widget.Material3.Button.TonalButton"
+
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+
+            android:layout_marginTop="12dp"
+
+            android:text="Add Advance"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+
+            app:cornerRadius="12dp" />
+
+
+        <!-- ===================================================== -->
+        <!-- RECENT TRANSACTIONS TITLE -->
+        <!-- ===================================================== -->
+
+        <TextView
+            android:id="@+id/tvTransactionsTitle"
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:layout_marginTop="32dp"
+
+            android:text="Recent Transactions"
+            android:textColor="?android:attr/textColorPrimary"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+
+        <!-- ===================================================== -->
+        <!-- TRANSACTIONS LIST -->
+        <!-- ===================================================== -->
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvTransactions"
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:layout_marginTop="12dp"
+
+            android:nestedScrollingEnabled="false"
+
+            tools:itemCount="3"
+            tools:listitem="@layout/item_transaction" />
+
+
+        <!-- ===================================================== -->
+        <!-- ADVANCE HISTORY TITLE -->
+        <!-- ===================================================== -->
+
+        <TextView
+            android:id="@+id/tvAdvancesTitle"
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:layout_marginTop="24dp"
+
+            android:text="Advance History"
+            android:textColor="?android:attr/textColorPrimary"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+
+        <!-- ===================================================== -->
+        <!-- ADVANCES LIST -->
+        <!-- ===================================================== -->
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvAdvances"
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="20dp"
+
+            android:nestedScrollingEnabled="false"
+
+            tools:itemCount="2"
+            tools:listitem="@layout/item_advance" />
+
+    </LinearLayout>
+
+</ScrollView>

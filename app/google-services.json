@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "232944907587",
+    "project_id": "staffflow-c0eb1",
+    "storage_bucket": "staffflow-c0eb1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:232944907587:android:7cb4a22cb5748e591eabf6",
+        "android_client_info": {
+          "package_name": "com.fi.staffflow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtjaD6ow57L39KnfLeaGnOucRbs-arcZk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
